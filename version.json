@@ -1,7 +1,7 @@
    {
-     "versionCode": 4,
-     "versionName": "1.3.0",
+     "versionCode": 5,
+     "versionName": "1.4.0",
      "apkUrl": "https://github.com/msegurab92/newtv/releases/latest/download/NewTV.apk",
-      "notes": "Nueva vista de TV en vivo con guía de programación y vista previa.",
+      "notes": "Nueva vista de TV en vivo, pantalla completa sin recargar y retroceso más rápido.",
      "force": false
    }
